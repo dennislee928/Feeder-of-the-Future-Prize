@@ -35,6 +35,7 @@
   "overrides": {
     "cross-spawn": "^7.1.0",
     "brace-expansion": "^2.1.7",
-    "minimatch": "^11.0.8"
+    "minimatch": "^11.0.8",
+    "js-yaml": "^4.3.2"
   }
 }
